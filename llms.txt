@@ -1,0 +1,11 @@
+# Riesgos en banca y seguros: el mapa completo
+
+> Todos los riesgos que maneja un banco y una aseguradora en un solo mapa, contado para cualquier área y sin fórmulas: qué es un riesgo, el apetito y los límites, las tres líneas de defensa, los riesgos financieros, los propios del seguro, los no financieros (operacional, ciber, terceros, modelo, cumplimiento, conducta, reputación, clima) y cómo se gestionan todos juntos.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/riesgos-en-banca-y-seguros/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/riesgos-en-banca-y-seguros/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/riesgos-en-banca-y-seguros/temario.md)
